@@ -13,6 +13,32 @@ classical PI/FOC and **TD3** controllers. The project covers current and speed
 tracking with continuous motor dynamics, actuator constraints, and seeded
 reference profiles.
 
+## Why this project exists
+
+The goal is to make electric-drive control experiments easier to inspect and reproduce with free Python tools, without requiring MATLAB/Simulink. Students and researchers can run classical baselines, inspect the motor dynamics and experiment with learned controllers. This is an early-stage research codebase; it does not claim established community adoption.
+
+## Evidence and next steps
+
+The documented 128-transition TD3 run is a smoke test, not a quantitative research result. Historical PI/FOC and TD3 cases are not automatically matched comparisons. See the [benchmark protocol](docs/benchmarking.md) for the evidence needed before drawing performance conclusions and the [research roadmap](docs/roadmap.md) for planned work.
+
+## Historical quantitative results
+
+Selected values from Table 5.6, printed page 40 (PDF page 47), of the [BSc thesis](https://github.com/Laxi03/laxi03.github.io/blob/d52ac30dee3ffd8c8aba5ecb1e0a27c28e51989b/public/pdf/bsc-thesis.pdf):
+
+| Metric (as reported) | PI | TD3 |
+| --- | ---: | ---: |
+| Rise time [s] | 0.00900 | 0.00760 |
+| Peak overshoot [%] | 32.800 | 9.014 |
+| RMS applied voltage [V] | 8.930 | 12.281 |
+
+These are historical thesis values, transcribed from the published table, not fresh measurements of the current package. The current repository explicitly warns that historical baseline and TD3 assumptions differ. The table therefore does not establish a matched benchmark for the current source or a general TD3 advantage. See [provenance and limitations](docs/results.md).
+
+## Related research
+
+- Kun László Ákos, [Simulation of Controlled Electric Drives in a Python-Based Environment](https://github.com/Laxi03/laxi03.github.io/blob/d52ac30dee3ffd8c8aba5ecb1e0a27c28e51989b/public/pdf/bsc-thesis.pdf), BSc thesis, January 2026.
+- Author: [ORCID 0009-0005-7903-3810](https://orcid.org/0009-0005-7903-3810).
+- [Release and DOI checklist](docs/releasing.md).
+
 ## Quick start
 
 Use Python 3.12. From the repository directory:
