@@ -1,5 +1,7 @@
 # Motor Control Benchmark Suite
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025523.svg)](https://doi.org/10.5281/zenodo.25025523)
+
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue)](pyproject.toml)
 [![NumPy](https://img.shields.io/badge/NumPy-required-blue)](pyproject.toml)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-required-blue)](pyproject.toml)
@@ -32,6 +34,10 @@ Selected values from Table 5.6, printed page 40 (PDF page 47), of the [BSc thesi
 | RMS applied voltage [V] | 8.930 | 12.281 |
 
 These are historical thesis values, transcribed from the published table, not fresh measurements of the current package. The current repository explicitly warns that historical baseline and TD3 assumptions differ. The table therefore does not establish a matched benchmark for the current source or a general TD3 advantage. See [provenance and limitations](docs/results.md).
+
+## Cite the software
+
+The [v0.1.0 source release](https://doi.org/10.5281/zenodo.25025523) is archived on Zenodo. Cite this version for experiments based on it, and record the source revision and configuration. The [all-version DOI](https://doi.org/10.5281/zenodo.25025522) identifies the software across releases. Citation metadata is in [CITATION.cff](CITATION.cff).
 
 ## Related research
 
